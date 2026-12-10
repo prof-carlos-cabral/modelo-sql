@@ -6,8 +6,10 @@
     "memory": "4gb",
     "storage": "32gb"
   },
-  "forwardPorts": [5432],
-  "onCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends postgresql postgresql-client sqlite3 && sudo service postgresql start && sudo -u postgres psql -c \"ALTER USER postgres WITH PASSWORD 'postgres';\" && sudo -u postgres createdb aula && sqlite3 dados/loja.db < sql/01_esquema.sql && sudo -u postgres psql -d aula -f sql/01_esquema.sql",
+  "forwardPorts": [
+    5432
+  ],
+  "onCreateCommand": "(command -v locale-gen >/dev/null || (sudo apt-get update && sudo apt-get install -y --no-install-recommends locales)) && sudo sed -i -E \"s/^# *(pt_BR\\.UTF-8)/\\1/\" /etc/locale.gen && sudo locale-gen && sudo apt-get update && sudo apt-get install -y --no-install-recommends postgresql postgresql-client sqlite3 && sudo service postgresql start && sudo -u postgres psql -c \"ALTER USER postgres WITH PASSWORD 'postgres';\" && sudo -u postgres createdb aula && sqlite3 dados/loja.db < sql/01_esquema.sql && sudo -u postgres psql -d aula -f sql/01_esquema.sql",
   "postStartCommand": "sudo service postgresql start",
   "customizations": {
     "vscode": {
@@ -20,5 +22,9 @@
         "ms-ceintl.vscode-language-pack-pt-br"
       ]
     }
+  },
+  "containerEnv": {
+    "LANG": "pt_BR.UTF-8",
+    "LC_ALL": "pt_BR.UTF-8"
   }
 }
