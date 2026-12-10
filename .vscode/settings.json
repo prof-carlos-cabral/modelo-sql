@@ -1,0 +1,63 @@
+{
+  "workbench.colorTheme": "Dark Modern",
+  "workbench.startupEditor": "readme",
+  "workbench.editor.tabSizing": "shrink",
+  "workbench.panel.showLabels": false,
+  "window.density.layout": "compact",
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/node_modules": true
+  },
+  "editor.accessibilitySupport": "off",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.autoIndentOnPaste": true,
+  "editor.insertSpaces": true,
+  "editor.minimap.autohide": "scroll",
+  "editor.mouseWheelZoom": true,
+  "editor.smoothScrolling": true,
+  "editor.stickyScroll.enabled": false,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "explorer.confirmDelete": false,
+  "explorer.incrementalNaming": "smart",
+  "explorer.fileNesting.enabled": false,
+  "extensions.ignoreRecommendations": true,
+  "terminal.integrated.scrollback": 20000,
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "git.autofetch": false,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.mergeEditor": true,
+  "git.addAICoAuthor": "off",
+  "chat.disableAIFeatures": true,
+  "editor.tabSize": 2,
+  "workbench.editorAssociations": {
+    "*.db": "sqlite-viewer.option",
+    "*.sqlite": "sqlite-viewer.option",
+    "*.sqlite3": "sqlite-viewer.option"
+  },
+  "sqltools.connections": [
+    {
+      "connectionTimeout": 15,
+      "driver": "PostgreSQL",
+      "name": "PostgreSQL (Local - aula)",
+      "server": "localhost",
+      "username": "postgres",
+      "database": "aula",
+      "password": "postgres",
+      "port": 5432
+    },
+    {
+      "database": "${workspaceFolder}/dados/loja.db",
+      "driver": "SQLite",
+      "name": "SQLite (dados/loja.db)"
+    }
+  ]
+}
