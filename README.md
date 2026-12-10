@@ -1,6 +1,6 @@
 # Ambiente de Desenvolvimento — Banco de Dados (PostgreSQL e SQLite)
 
-Repositório modelo com servidor **PostgreSQL** local e **SQLite** pré-configurados no VS Code.
+Repositório modelo com servidor **PostgreSQL 19** local e **SQLite** pré-configurados no VS Code.
 
 ## 1. Como criar sua cópia
 
